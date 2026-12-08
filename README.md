@@ -23,7 +23,7 @@ Com os três arquivos `.csv` importados no Google Colab, realizou-se o diagnóst
   - **Histograma**: Distribuição da frequência salarial em faixas de remuneração.
   - **Gráfico de Colunas**: Média salarial agrupada por ano de admissão do funcionário.
 
----
+------
 
 ## 🛠️ Tecnologias e Ferramentas Utilizadas
 - **Banco de Dados**: Oracle SQL / FreeSQL (Esquema `HR`)
@@ -31,3 +31,8 @@ Com os três arquivos `.csv` importados no Google Colab, realizou-se o diagnóst
 - **Bibliotecas Python**: Pandas, NumPy, Matplotlib
 - **Ambiente de Desenvolvimento**: Google Colab
 - **Versionamento & Documentação**: GitHub
+
+  -----
+  ---
+## 🎥 Vídeo de Apresentação
+[Assista aqui à apresentação do projeto no YouTube/Drive](https://www.loom.com/share/19325c0204f549b58f0f4cd7bdb2d92e)
